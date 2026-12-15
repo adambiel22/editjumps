@@ -165,6 +165,7 @@ exclude = [
     "editjumps/pipeline/train/pretrain_esm.py",
     "editjumps/pipeline/train/convert_esm_checkpoint.py",
     "editjumps/core/edit_flows/loss.py",
+    "editjumps/core/edit_flows/model.py",
     "editjumps/core/pseudo_likelihood.py",
     "editjumps/pipeline/train/evoflows.py",
     "editjumps/pipeline/train/calibrate_throughput.py",
